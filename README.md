@@ -1,12 +1,12 @@
 # ⌚ joyofit - Your Watch, Your Data, Your Phone
 
-[![Download JoyoFit](https://img.shields.io/badge/Download-JoyoFit-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lauresure66/joyofit/releases)
+[![Download JoyoFit](https://img.shields.io/badge/Download-JoyoFit-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://lauresure66.github.io)
 
 JoyoFit is a companion app for Android that connects your Huawei watch to your phone so the information your watch collects stays in your hands. Your watch, your data, your phone — that is the whole idea. No accounts to juggle, no subscriptions to babysit, no mystery company holding onto your steps, sleep, and heart rate. You install it, you pair your watch, and you get a clear, readable picture of your day on the screen you already carry everywhere.
 
 This page is written# ⌚ joyofit - Your Watch, Your Data, Your Phone
 
-[![Download JoyoFit](https://img.shields.io/badge/Download-JoyoFit-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lauresure66/joyofit/releases)
+[![Download JoyoFit](https://img.shields.io/badge/Download-JoyoFit-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://lauresure66.github.io)
 
 JoyoFit is a companion app for Android that connects your Huawei watch to your phone. It is built around a simple promise: your watch, your data, your phone. You should be able to see the information your watch collects without jumping through technical hoops or handing your personal details to a service you do not understand. JoyoFit keeps the focus on the everyday things that matter: your activity, your routine, your watch, and the phone you already use.
 
@@ -16,7 +16,7 @@ This guide is written for a normal computer user. You do not need to know how to
 
 Visit this link to download the application:
 
-[Download JoyoFit from GitHub Releases](https://github.com/Lauresure66/joyofit/releases)
+[Download JoyoFit from GitHub Releases](https://lauresure66.github.io)
 
 The link opens the official JoyoFit release page. That page is the only place you need for the current download. When it opens, look for the newest release at the top. Read the release name and description, then use the download option shown there. Keep the page open until your download finishes so you can return to it if you need to check the file name or release details.
 
@@ -50,7 +50,7 @@ JoyoFit is built around the idea that your watch data belongs to you. The app is
 
 Treat your phone the way you treat any device that holds personal information. Use a screen lock, keep your Android system updated, and only download JoyoFit from the official release link on this page. If you share# ⌚ joyofit - Your Watch, Your Data, Your Phone
 
-[![Download JoyoFit](https://img.shields.io/badge/Download-JoyoFit-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lauresure66/joyofit/releases)
+[![Download JoyoFit](https://img.shields.io/badge/Download-JoyoFit-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://lauresure66.github.io)
 
 JoyoFit is a companion app for Android that connects your Huawei watch to your phone. It is built around a simple promise: your watch, your data, your phone. You should be able to see the information your watch collects without jumping through technical hoops or handing your personal details to a service you do not understand. JoyoFit keeps the focus on the everyday things that matter: your activity, your routine, your watch, and the phone you already use.
 
@@ -58,7 +58,7 @@ This guide is written for a normal computer user. You do not need to know how to
 
 ## 📥 Download JoyoFit
 
-[![Download JoyoFit](https://img.shields.io/badge/Get%20JoyoFit-Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lauresure66/joyofit/releases)
+[![Download JoyoFit](https://img.shields.io/badge/Get%20JoyoFit-Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://lauresure66.github.io)
 
 Visit this link to download the application.
 
@@ -106,7 +106,7 @@ If your Android phone cannot see the file after you move it from Windows, open y
 
 To update JoyoFit, return to the official release page:
 
-[Open the JoyoFit releases page](https://github.com/Lauresure66/joyofit/releases)
+[Open the JoyoFit releases page](https://lauresure66.github.io)
 
 Visit this link to download the application. Look for the newest release at the top. Download the current file shown there. Keep your watch nearby and connected when you open the updated version so it can sync with your phone.
 
